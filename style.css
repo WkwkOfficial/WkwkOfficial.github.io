@@ -60,11 +60,21 @@ body {
 
 .mynavbar {
   background-color: rgba(255, 255, 255, 0.3) !important;
+}
+.mynavbar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
   backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: -1;
 }
 
 .mynavbar .offcanvas {
   height: 100vh;
+  width: 280px !important;
+  max-width: 80vw;
+  background-color: rgba(255, 255, 255, 0.95);
 }
 
 .mynavbar .navbar-brand,
@@ -79,7 +89,7 @@ body {
 }
 
 .sticky-top {
-  overflow: hidden;
+overflow: visible;
 }
 
 .home {

@@ -398,9 +398,9 @@
 
     <script>
       simplyCountdown('.simply-countdown', {
-        year: 2024, // required
-            month: 11, // required
-            day: 7, // required
+        year: 2027, // required
+            month: 9, // required
+            day: 10, // required
             hours: 8, // Default is 0 [0-23] integer
             words: { //words displayed into the countdown
                 days: { singular: 'hari', plural: 'hari' },
@@ -410,19 +410,6 @@
             },
       });
     </script>
-
-    <script>
-      const stickytop = document.querySelector('.sticky-top');
-      const offcanvas = document.querySelector('.offcanvas');
-
-      offcanvas.addEventListener('show.bs.offcanvas', function(){
-        stickytop.style.overflow = 'visible';
-      });
-      
-      offcanvas.addEventListener('hidden.bs.offcanvas', function(){
-        stickytop.style.overflow = 'hidden';
-      });
-      </script>
 
       <script>
         const rootElement = document.querySelector(":root");
@@ -450,7 +437,7 @@
     }
 
     function playAudio() {
-      song.volume = 0.3;
+      song.volume = 0.4;
       audioIconWrapper.style.display = 'flex';
       song.play();
       isPlaying = true;
